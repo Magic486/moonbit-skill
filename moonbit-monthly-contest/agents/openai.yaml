@@ -1,0 +1,6 @@
+interface:
+  display_name: "MoonBit 月度赛事指南"
+  short_description: "核对当期规则、准备申报材料并检查报名条件"
+  default_prompt: "使用 $moonbit-monthly-contest 根据对话中的赛事和月份，核对相关规则并帮助准备申报材料。"
+policy:
+  allow_implicit_invocation: true
